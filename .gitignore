@@ -1,0 +1,13 @@
+# Release binaries are uploaded through GitHub Releases, not committed.
+*.exe
+*.msi
+*.zip
+*.7z
+*.tar
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
